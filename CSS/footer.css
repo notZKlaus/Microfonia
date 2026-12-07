@@ -1,0 +1,73 @@
+.rodape {
+  background-color: var(--tinta);
+  padding: 48px 20px 24px;
+}
+
+.rodape__marca {
+  font-family: var(--fonte-principal);
+  color: var(--amarelo);
+  font-weight: 900;
+  font-size: 50px;
+  text-transform: uppercase;
+  line-height: 0.9;
+}
+
+.rodape__info {
+  color: var(--papel);
+  font-family: var(--fonte-secundaria);
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.rodape__links {
+  display: flex;
+  gap: 24px;
+}
+
+.rodape__link {
+  font-family: var(--fonte-secundaria);
+  color: var(--papel);
+  text-decoration: underline;
+  padding: 12px 0;
+  display: inline-block;
+}
+
+.rodape__aviso {
+  border-top: 1px solid var(--papel);
+  padding-top: 10px;
+  margin-top: 24px;
+  color: rgb(236 234 228 / 0.7);
+  font-family: var(--fonte-secundaria);
+  font-size: 14px;
+  border-top: 1px solid rgb(236 234 228 / 0.15);
+}
+
+@media (min-width: 1024px) {
+  .rodape {
+    padding: 56px 48px 18px;
+  }
+
+  .rodape__topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+
+  .rodape__marca {
+    font-size: 72px;
+  }
+
+  .rodape__info {
+    font-size: 17px;
+  }
+
+  .rodape__links {
+    gap: 28px;
+  }
+
+  .rodape__aviso {
+    margin-top: 48px;
+    padding-top: 18px;
+    text-align: center;
+  }
+}

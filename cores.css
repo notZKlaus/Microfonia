@@ -1,0 +1,26 @@
+/* Paleta do Festival Microfonia
+   Cole este bloco no começo do seu CSS principal. */
+:root {
+  --papel: #ECEAE4;    /* fundo principal do site */
+  --tinta: #1B1A1F;    /* textos e seções escuras */
+  --azul: #3354FF;     /* botões e links */
+  --rosa: #FF48B0;     /* destaques e formas (nunca texto sobre o papel) */
+  --amarelo: #FFE800;  /* detalhes pequenos, como selo de "esgotado" ou data */
+  --fonte-principal: "Anybody", sans-serif;
+  --fonte-secundaria: "Anybody", sans-serif;
+}
+
+
+/* Combinações de texto que passam no teste de contraste:
+   tinta sobre papel ......... 14,4 : 1
+   papel sobre tinta ......... 14,4 : 1
+   amarelo sobre tinta ....... 13,8 : 1
+   tinta sobre amarelo ....... 13,8 : 1
+   tinta sobre rosa .......... 5,6 : 1
+   rosa sobre tinta .......... 5,6 : 1
+   papel sobre azul .......... 4,5 : 1  (botões)
+   azul sobre papel .......... 4,5 : 1  (links)
+
+   Não use para texto:
+   rosa sobre papel .......... 2,6 : 1
+   azul sobre tinta .......... 3,2 : 1  (só para títulos bem grandes) */

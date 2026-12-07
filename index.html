@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Microfonia</title>
+    <link rel="stylesheet" href="./CSS/reset.css" />
+    <link rel="stylesheet" href="./CSS/styles.css" />
+    <link rel="stylesheet" href="./CSS/header.css" />
+    <link rel="stylesheet" href="./CSS/infos.css" />
+    <link rel="stylesheet" href="./CSS/lineup.css" />
+    <link rel="stylesheet" href="./CSS/ingressos.css" />
+    <link rel="stylesheet" href="./CSS/perguntas.css" />
+    <link rel="stylesheet" href="./CSS/avise-me.css" />
+    <link rel="stylesheet" href="./CSS/footer.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Hanken+Grotesk:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="cabecalho">
+      <a href="#topo" class="logo">Microfonia</a>
+      <input type="checkbox" id="menu" class="container__botao" />
+      <label for="menu" class="container__rotulo" aria-label="abrir menu">
+        <span class="cabecalho__menu-hamburguer"></span>
+      </label>
+      <ul class="lista-menu">
+        <li class="lista-menu__item">
+          <a href="#lineup" class="lista-menu__link">Line-up</a>
+        </li>
+        <li class="lista-menu__item">
+          <a href="#ingressos" class="lista-menu__link">Ingressos</a>
+        </li>
+        <li class="lista-menu__item">
+          <a href="#perguntas" class="lista-menu__link">Perguntas</a>
+        </li>
+        <li class="lista-menu__item lista-menu__item--acao">
+          <a href="#ingressos" class="botao">Comprar ingresso</a>
+        </li>
+      </ul>
+    </header>
+    <section class="abertura" id="topo">
+      <div class="abertura__texto">
+        <p class="data">17 e 18 de outubro</p>
+        <h1 class="titulo">Micro<br />fonia</h1>
+        <p class="descricao-secao">
+          Dois dias de rock independente num galpão na zona leste de São Paulo.
+        </p>
+        <div class="abertura__botoes">
+          <a href="#ingressos" class="botao">Comprar ingresso</a>
+          <a href="#lineup" class="botao botao--contorno">Ver line-up</a>
+        </div>
+      </div>
+      <div class="abertura__imagem"></div>
+    </section>
+    <section class="artistas" id="lineup">
+      <div class="artistas__cabecalho">
+        <h2 class="titulo-secao">Line-up</h2>
+        <p class="descricao-secao">
+          Nove bandas, sábado e domingo, sempre a partir do meio da tarde.
+        </p>
+      </div>
+      <ul class="artistas__lista">
+        <li class="artistas__item">
+          <img
+            src="./img/artista-os-inquilinos.webp"
+            alt=""
+            class="artistas__imagem"
+            width="96"
+            height="96"
+          />
+          <div>
+            <h3 class="artistas__nome">Os Inquilinos</h3>
+            <p class="artistas__horario">Sábado, 21h</p>
+          </div>
+        </li>
+        <li class="artistas__item">
+          <img
+            src="./img/artista-mariana-feedback.webp"
+            alt=""
+            class="artistas__imagem"
+            width="96"
+            height="96"
+          />
+          <div>
+            <h3 class="artistas__nome">Mariana Feedback</h3>
+            <p class="artistas__horario">Sábado, 19h30</p>
+          </div>
+        </li>
+        <li class="artistas__item">
+          <img
+            src="./img/artista-ferrugem.webp"
+            alt=""
+            class="artistas__imagem"
+            width="96"
+            height="96"
+          />
+          <div>
+            <h3 class="artistas__nome">Ferrugem</h3>
+            <p class="artistas__horario">Sábado, 18h</p>
+          </div>
+        </li>
+        <li class="artistas__item">
+          <img
+            src="./img/artista-fita-crepe.webp"
+            alt=""
+            class="artistas__imagem"
+            width="96"
+            height="96"
+          />
+          <div>
+            <h3 class="artistas__nome">Fita Crepe</h3>
+            <p class="artistas__horario">Sábado, 16h30</p>
+          </div>
+        </li>
+        <li class="artistas__item">
+          <img
+            src="./img/artista-cao-danado.webp"
+            alt=""
+            class="artistas__imagem"
+            width="96"
+            height="96"
+          />
+          <div>
+            <h3 class="artistas__nome">Cão Danado</h3>
+            <p class="artistas__horario">Domingo, 21h</p>
+          </div>
+        </li>
+        <li class="artistas__item">
+          <img
+            src="./img/artista-sobrado.webp"
+            alt=""
+            class="artistas__imagem"
+            width="96"
+            height="96"
+          />
+          <div>
+            <h3 class="artistas__nome">Sobrado</h3>
+            <p class="artistas__horario">Domingo, 19h30</p>
+          </div>
+        </li>
+        <li class="artistas__item">
+          <img
+            src="./img/artista-luz-de-garagem.webp"
+            alt=""
+            class="artistas__imagem"
+            width="96"
+            height="96"
+          />
+          <div>
+            <h3 class="artistas__nome">Luz de Garagem</h3>
+            <p class="artistas__horario">Domingo, 18h</p>
+          </div>
+        </li>
+        <li class="artistas__item">
+          <img
+            src="./img/artista-as-fitas-cassete.webp"
+            alt=""
+            class="artistas__imagem"
+            width="96"
+            height="96"
+          />
+          <div>
+            <h3 class="artistas__nome">As Fitas Cassete</h3>
+            <p class="artistas__horario">Domingo, 16h30</p>
+          </div>
+        </li>
+        <li class="artistas__item">
+          <img
+            src="./img/artista-neon-velho.webp"
+            alt=""
+            class="artistas__imagem"
+            width="96"
+            height="96"
+          />
+          <div>
+            <h3 class="artistas__nome">Neon Velho</h3>
+            <p class="artistas__horario">Domingo, 15h</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+    <section class="ingressos" id="ingressos">
+      <h2 class="titulo-secao">Ingressos</h2>
+      <p class="descricao-secao">
+        Todos os ingressos valem para os dois dias. A venda abre em agosto.
+      </p>
+      <ul class="ingressos__lista">
+        <li class="ingressos__cartao ingressos__cartao--destaque">
+          <p class="ingressos__selo">Recomendado</p>
+          <h3 class="ingressos__nome">Inteira</h3>
+          <p class="ingressos__preco">R$ 200</p>
+          <p class="ingressos__texto">
+            Entrada nos dois dias, acesso à pista e às duas áreas de comida.
+          </p>
+          <a href="#avise" class="botao botao--escuro">Quero esse</a>
+        </li>
+        <li class="ingressos__cartao">
+          <h3 class="ingressos__nome">Meia-entrada</h3>
+          <p class="ingressos__preco">R$ 100</p>
+          <p class="ingressos__texto">
+            Para estudantes, professores e maiores de 60 anos, com documento na
+            entrada.
+          </p>
+          <a href="#avise" class="botao botao--contorno">Quero esse</a>
+        </li>
+        <li class="ingressos__cartao">
+          <h3 class="ingressos__nome">VIP</h3>
+          <p class="ingressos__preco">R$ 380</p>
+          <p class="ingressos__texto">
+            Tudo da inteira, mais área com vista do palco, banheiro exclusivo e
+            pôster do festival.
+          </p>
+          <a href="#avise" class="botao botao--contorno">Quero esse</a>
+        </li>
+      </ul>
+    </section>
+    <section class="duvidas" id="perguntas">
+      <h2 class="titulo-secao">Perguntas</h2>
+      <div class="duvidas__lista">
+        <details class="duvidas__pergunta">
+          <summary class="duvidas__titulo">Qual a idade mínima?</summary>
+          <p class="duvidas__resposta">
+            16 anos. Menores de 16 entram acompanhados de um responsável.
+          </p>
+        </details>
+        <details class="duvidas__pergunta">
+          <summary class="duvidas__titulo">Posso sair e voltar?</summary>
+          <p class="duvidas__resposta">
+            Pode, uma vez por dia, com a pulseira no braço.
+          </p>
+        </details>
+        <details class="duvidas__pergunta">
+          <summary class="duvidas__titulo">Tem guarda-volumes?</summary>
+          <p class="duvidas__resposta">
+            Tem, na entrada principal, com pagamento no local.
+          </p>
+        </details>
+        <details class="duvidas__pergunta">
+          <summary class="duvidas__titulo">Como chego no galpão?</summary>
+          <p class="duvidas__resposta">
+            O endereço completo sai junto com o ingresso.
+          </p>
+        </details>
+      </div>
+    </section>
+    <section class="avise-me" id="avise">
+      <div class="avise-me__texto">
+        <h2 class="titulo-secao">Avise-me quando abrir a venda</h2>
+        <p class="descricao-secao">
+          Um e-mail só, no dia em que os ingressos saírem.
+        </p>
+      </div>
+      <form class="avise-me__form">
+        <label for="email" class="avise-me__rotulo">Seu e-mail</label>
+        <div class="avise-me__linha">
+          <input
+            type="email"
+            id="email"
+            name="email"
+            class="avise-me__campo"
+            placeholder="voce@email.com"
+            autocomplete="email"
+            required
+          />
+          <button type="submit" class="botao botao--escuro">
+            Quero ser avisado
+          </button>
+        </div>
+      </form>
+    </section>
+    <footer class="rodape">
+      <div class="rodape__topo">
+        <div>
+          <p class="rodape__marca">Microfonia</p>
+          <p class="rodape__info">
+            17 e 18 de outubro, zona leste de São Paulo
+          </p>
+        </div>
+        <ul class="rodape__links">
+          <li><a href="#" class="rodape__link">Instagram</a></li>
+          <li><a href="#" class="rodape__link">Spotify</a></li>
+          <li><a href="#" class="rodape__link">Contato</a></li>
+        </ul>
+      </div>
+      <p class="rodape__aviso">
+        Festival fictício. Projeto de estudo de ZKlaus.
+      </p>
+    </footer>
+  </body>
+</html>

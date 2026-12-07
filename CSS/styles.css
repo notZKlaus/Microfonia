@@ -1,0 +1,68 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --papel: #eceae4;
+  --tinta: #1b1a1f;
+  --azul: #3354ff;
+  --rosa: #ff48b0;
+  --amarelo: #ffe800;
+  --fonte-principal: "Anybody", sans-serif;
+  --fonte-secundaria: "Hanken Grotesk", sans-serif;
+}
+
+body {
+  background-color: var(--papel);
+  color: var(--tinta);
+}
+
+.titulo-secao {
+  font-family: var(--fonte-principal);
+  font-size: 46px;
+  font-weight: 900;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+  color: var(--tinta);
+}
+
+.descricao-secao {
+  font-family: var(--fonte-secundaria);
+  font-size: 17px;
+  padding-bottom: 1em;
+  line-height: 1.45;
+}
+
+.botao {
+  display: block;
+  padding: 16px;
+  border-radius: 4px;
+  background-color: var(--azul);
+  color: var(--papel);
+  text-align: center;
+  text-decoration: none;
+  font-family: var(--fonte-secundaria);
+  font-weight: 700;
+  font-size: 18px;
+  border: none;
+  width: 100%;
+  cursor: pointer;
+}
+
+.botao.botao--contorno {
+  background-color: transparent;
+  border: 2px solid var(--papel);
+  color: var(--papel);
+}
+
+.botao--escuro {
+  background-color: var(--tinta);
+}
+
+@media (min-width: 1024px) {
+  .titulo-secao {
+    font-size: 88px;
+  }
+}

@@ -1,0 +1,83 @@
+.avise-me {
+  background-color: var(--azul);
+  padding: 64px 20px 72px;
+}
+
+.avise-me .titulo-secao {
+  color: var(--papel);
+  font-size: 38px;
+}
+
+.avise-me .descricao-secao {
+  color: var(--papel);
+}
+
+.avise-me__form {
+  gap: 10px;
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.avise-me__rotulo {
+  font-family: var(--fonte-secundaria);
+  font-weight: bold;
+  color: var(--papel);
+}
+
+.avise-me__campo {
+  padding: 15px;
+  border: 2px solid var(--tinta);
+  border-radius: 4px;
+  background-color: var(--papel);
+  font-size: 17px;
+  font-family: var(--fonte-secundaria);
+}
+
+.avise-me__linha {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.avise-me__linha .botao {
+  width: auto;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+@media (min-width: 1024px) {
+  .avise-me {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 48px;
+    padding: 90px 48px;
+  }
+
+  .avise-me .titulo-secao {
+    font-size: 64px;
+  }
+
+  .avise-me .descricao-secao {
+    font-size: 20px;
+    padding-bottom: 0;
+  }
+
+  .avise-me__form {
+    width: 520px;
+    margin-top: 0;
+  }
+
+  .avise-me__linha {
+    flex-direction: row;
+  }
+
+  .avise-me__campo {
+    flex: 1;
+  }
+
+  .avise-me__linha .botao {
+    width: auto;
+  }
+}

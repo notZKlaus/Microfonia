@@ -1,0 +1,113 @@
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  padding: 12px 20px;
+  background-color: var(--papel);
+  border-bottom: 2px solid var(--tinta);
+}
+
+.logo {
+  font-family: var(--fonte-principal);
+  font-weight: 800;
+  font-size: 26px;
+  color: var(--tinta);
+  text-decoration: none;
+}
+
+.container__botao {
+  display: none;
+}
+
+.container__rotulo {
+  display: flex;
+  cursor: pointer;
+}
+
+.cabecalho__menu-hamburguer {
+  width: 44px;
+  height: 44px;
+  background-image: url(../img/Botao-menu.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  border-radius: 4px;
+}
+
+.container__botao:checked ~ .container__rotulo .cabecalho__menu-hamburguer {
+  background-color: var(--papel);
+  filter: invert(1);
+}
+
+.lista-menu {
+  display: none;
+  position: absolute;
+  top: calc(100% + 2px);
+  left: 0;
+  right: 0;
+  z-index: 10;
+  background-color: var(--papel);
+  border-bottom: 2px solid var(--tinta);
+}
+
+.container__botao:checked ~ .lista-menu {
+  display: block;
+}
+
+.lista-menu__item + .lista-menu__item {
+  border-top: 1px solid var(--tinta);
+}
+
+.lista-menu__link {
+  display: block;
+  padding: 18px 20px;
+  color: var(--tinta);
+  text-decoration: none;
+  font-family: var(--fonte-principal);
+  font-weight: 800;
+  font-size: 28px;
+  text-transform: uppercase;
+}
+
+.lista-menu__item--acao {
+  padding: 16px 20px 20px;
+}
+
+@media (min-width: 1024px) {
+  .cabecalho {
+    padding: 14px 48px;
+  }
+
+  .container__rotulo {
+    display: none;
+  }
+
+  .lista-menu {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    position: static;
+    border-bottom: none;
+    background-color: transparent;
+  }
+  .lista-menu__item + .lista-menu__item {
+    border-top: none;
+  }
+
+  .lista-menu__link {
+    padding: 8px 0;
+    font-family: var(--fonte-secundaria);
+    font-weight: 600;
+    text-transform: none;
+    font-size: 17px;
+  }
+
+  .lista-menu__item--acao {
+    padding: 0;
+  }
+
+  .lista-menu .botao {
+    width: auto;
+    padding: 12px 22px;
+  }
+}

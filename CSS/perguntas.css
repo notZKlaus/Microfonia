@@ -1,0 +1,68 @@
+.duvidas {
+  padding: 64px 20px 72px;
+}
+
+.duvidas .titulo-secao {
+  margin-bottom: 28px;
+}
+
+.duvidas__titulo {
+  font-family: var(--fonte-secundaria);
+  color: var(--tinta);
+  font-size: 21px;
+  font-weight: bold;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.duvidas__pergunta {
+  border-bottom: 2px solid var(--tinta);
+  padding: 18px 0;
+}
+
+.duvidas__resposta {
+  font-family: var(--fonte-secundaria);
+  font-size: 16px;
+  margin-top: 10px;
+  line-height: 1.55;
+}
+
+.duvidas__titulo::-webkit-details-marker {
+  display: none;
+}
+
+.duvidas__titulo::after {
+  content: "+";
+}
+
+.duvidas__pergunta[open] .duvidas__titulo::after {
+  content: "−";
+}
+
+.duvidas__lista {
+  border-top: 2px solid var(--tinta);
+}
+
+@media (min-width: 1024px) {
+  .duvidas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 64px;
+    align-items: start;
+    padding: 110px 48px;
+  }
+
+  .duvidas .titulo-secao {
+    margin-bottom: 0;
+  }
+
+  .duvidas__pergunta {
+    padding: 22px 0;
+  }
+
+  .duvidas__resposta {
+    font-size: 18px;
+  }
+}

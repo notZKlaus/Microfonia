@@ -1,0 +1,81 @@
+.abertura__texto {
+  padding: 30px 20px;
+}
+
+.data {
+  font-family: var(--fonte-secundaria);
+  font-size: 17px;
+  font-weight: 700;
+  padding-bottom: 1em;
+}
+
+.titulo {
+  font-family: var(--fonte-principal);
+  font-size: 118px;
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: 0.85;
+  margin-bottom: 18px;
+  font-stretch: 58%;
+}
+
+.abertura__imagem {
+  background-image: url(../img/hero-mobile.webp);
+  background-size: cover;
+  height: 360px;
+  background-position: center;
+  border-top: 2px solid var(--tinta);
+  border-bottom: 2px solid var(--tinta);
+}
+
+.abertura__botoes{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.abertura__texto .botao--contorno {
+    color: var(--tinta);
+    border-color: var(--tinta);
+  }
+
+@media (min-width: 1024px) {
+  .abertura {
+    display: flex;
+    border-bottom: 2px solid var(--tinta);
+  }
+
+  .abertura__texto {
+    flex: 1;
+    padding: 80px 48px;
+  }
+
+  .abertura__imagem {
+    flex: 1;
+    height: auto;
+    border-top: none;
+    border-bottom: none;
+    border-left: 2px solid var(--tinta);
+  }
+
+  .titulo {
+    font-size: 200px;
+  }
+
+  .data {
+    font-size: 22px;
+  }
+
+  .abertura .descricao-secao {
+    font-size: 22px;
+  }
+
+  .abertura__texto .botao {
+    width: auto;
+    padding: 18px 30px;
+  }
+
+  .abertura__botoes{
+    flex-direction: row;
+}
+}

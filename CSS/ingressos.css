@@ -1,0 +1,108 @@
+.ingressos {
+  background-color: var(--tinta);
+  padding: 64px 20px 72px;
+}
+
+.ingressos .titulo-secao {
+  color: var(--papel);
+}
+
+.ingressos .descricao-secao {
+  color: var(--papel);
+}
+
+.ingressos__lista {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 15px;
+}
+
+.ingressos__cartao {
+  border: 2px solid var(--papel);
+  border-radius: 6px;
+  padding: 24px;
+  color: var(--papel);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ingressos__cartao--destaque {
+  background-color: var(--rosa);
+  color: var(--tinta);
+  border-color: var(--rosa);
+}
+
+.ingressos__selo {
+  font-family: var(--fonte-secundaria);
+  font-weight: 700;
+  background-color: var(--amarelo);
+  font-size: 14px;
+  align-self: flex-start;
+  padding: 5px 10px;
+}
+
+.ingressos__preco {
+  font-size: 44px;
+  font-family: var(--fonte-secundaria);
+  font-weight: 700;
+}
+
+.ingressos__texto {
+  font-family: var(--fonte-secundaria);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.ingressos__nome {
+  font-family: var(--fonte-principal);
+  font-weight: 900;
+  font-size: 28px;
+  text-transform: uppercase;
+}
+
+@media (min-width: 1024px) {
+  .ingressos {
+    padding: 110px 48px 120px;
+  }
+
+  .ingressos .descricao-secao {
+    font-size: 20px;
+    max-width: 48ch;
+  }
+
+  .ingressos__lista {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    margin-top: 56px;
+  }
+
+  .ingressos__cartao--destaque {
+    order: 1;
+    transform: translateY(-16px);
+  }
+
+  .ingressos__cartao:last-child {
+    order: 2;
+  }
+
+  .ingressos__cartao {
+    padding: 36px;
+    gap: 14px;
+  }
+
+  .ingressos__nome {
+    font-size: 34px;
+  }
+
+  .ingressos__preco {
+    font-size: 56px;
+  }
+
+  .ingressos__texto {
+    font-size: 18px;
+    flex-grow: 1;
+  }
+}
